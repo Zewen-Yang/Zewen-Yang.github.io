@@ -34,6 +34,106 @@ _styles: |
     background-color: var(--global-theme-color);
     color: var(--global-bg-color);
   }
+  /* Spinning 3D book in the gallery button: six faces of a box, drawn in CSS. */
+  .pub-actions a.pub-action {
+    --book-cover: var(--global-theme-color);
+    --book-ink: var(--global-bg-color);
+  }
+  .pub-actions a.pub-action:hover,
+  .pub-actions a.pub-action:focus-visible {
+    --book-cover: var(--global-bg-color);
+    --book-ink: var(--global-theme-color);
+  }
+  .pub-book {
+    flex: none;
+    display: inline-block;
+    width: 18px;
+    height: 24px;
+    margin: 0 0.3rem 0 0.15rem;
+    perspective: 140px;
+  }
+  .pub-book-body {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    animation: pub-book-spin 6s linear infinite;
+  }
+  @keyframes pub-book-spin {
+    from {
+      transform: rotateX(-16deg) rotateY(0deg);
+    }
+    to {
+      transform: rotateX(-16deg) rotateY(360deg);
+    }
+  }
+  .pub-book-body span {
+    position: absolute;
+    display: block;
+    background: var(--book-cover);
+    transition: background-color 0.15s ease;
+  }
+  .pub-book-front {
+    inset: 0;
+    transform: translateZ(3px);
+    border-radius: 0 1.5px 1.5px 0;
+  }
+  .pub-book-front::after {
+    content: "";
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    right: 3px;
+    height: 2px;
+    background: var(--book-ink);
+    box-shadow: 0 4px 0 var(--book-ink);
+    opacity: 0.85;
+  }
+  .pub-book-back {
+    inset: 0;
+    transform: rotateY(180deg) translateZ(3px);
+    filter: brightness(0.8);
+    border-radius: 1.5px 0 0 1.5px;
+  }
+  .pub-book-spine {
+    top: 0;
+    left: -3px;
+    width: 6px;
+    height: 100%;
+    transform: rotateY(-90deg);
+    filter: brightness(0.65);
+  }
+  .pub-book-body span.pub-book-pages {
+    background: repeating-linear-gradient(90deg, #f3ecdd 0 1px, #cfc6b2 1px 2px);
+  }
+  .pub-book-edge {
+    top: 1px;
+    bottom: 1px;
+    left: calc(100% - 4px);
+    width: 6px;
+    transform: rotateY(90deg);
+  }
+  .pub-book-top {
+    left: 0;
+    right: 1px;
+    top: -2px;
+    height: 6px;
+    transform: rotateX(90deg);
+  }
+  .pub-book-bottom {
+    left: 0;
+    right: 1px;
+    top: calc(100% - 4px);
+    height: 6px;
+    transform: rotateX(-90deg);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pub-book-body {
+      animation: none;
+      transform: rotateX(-16deg) rotateY(-32deg);
+    }
+  }
   .post-header .post-description {
     display: none;
   }
@@ -64,7 +164,7 @@ _styles: |
 
 <div class="pub-actions">
   <a class="pub-action" href="https://zewen-yang.github.io/PubGallery/" target="_blank" rel="noopener">
-    <i class="fa-solid fa-book-open" aria-hidden="true"></i> Explore the 3D Publication Gallery <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+    <span class="pub-book" aria-hidden="true"><span class="pub-book-body"><span class="pub-book-front"></span><span class="pub-book-back"></span><span class="pub-book-spine"></span><span class="pub-book-pages pub-book-edge"></span><span class="pub-book-pages pub-book-top"></span><span class="pub-book-pages pub-book-bottom"></span></span></span> Explore the 3D Publication Gallery <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
   </a>
   <!-- Bibsearch Feature -->
   {% include bib_search.liquid %}
