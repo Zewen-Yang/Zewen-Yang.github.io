@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-18'
+  last_updated: '2026-11-24'
 papers:
   DbuBsVUAAAAJ:-f6ydRqryjwC:
     citations: 0
@@ -54,7 +54,7 @@ papers:
     title: Trajectory tracking control of UUV based on backstepping sliding mode with fuzzy switching gain in diving plane
     year: '2019'
   DbuBsVUAAAAJ:KlAtU1dfN6UC:
-    citations: 70
+    citations: 71
     title: Cooperative control of uncertain multiagent systems via distributed Gaussian processes
     year: '2022'
   DbuBsVUAAAAJ:L8Ckcad2t8MC:
@@ -190,7 +190,7 @@ papers:
     title: Discrete-time Path Tracking Control of Multiple UUVs Based on Virtual Leader under Time Varying Delay
     year: '2018'
   DbuBsVUAAAAJ:dfsIfKJdRG4C:
-    citations: 34
+    citations: 35
     title: 'SafeFlow: Safe robot motion planning with flow matching via control barrier functions'
     year: '2025'
   DbuBsVUAAAAJ:dhFuZR0502QC:
@@ -202,7 +202,7 @@ papers:
     title: Torque-induced-overshoot reduction inspired compensator for PMSMs using motor-physics embedded gaussian process regression
     year: '2024'
   DbuBsVUAAAAJ:eQOLeE2rZwMC:
-    citations: 66
+    citations: 67
     title: Trajectory tracking control of an underactuated AUV based on backstepping sliding mode with state prediction
     year: '2019'
   DbuBsVUAAAAJ:f2IySw72cVMC:
@@ -286,7 +286,7 @@ papers:
     title: "Two\u2010dimensional optimal path planning for autonomous underwater vehicle using a whale optimization algorithm"
     year: '2021'
   DbuBsVUAAAAJ:u-x6o8ySG0sC:
-    citations: 18
+    citations: 19
     title: "A novel path planning for AUV based on objects\u2019 motion parameters predication"
     year: '2018'
   DbuBsVUAAAAJ:u5HHmVD_uO8C:
@@ -302,7 +302,7 @@ papers:
     title: Distributed learning consensus control for unknown nonlinear multi-agent systems based on Gaussian processes
     year: '2021'
   DbuBsVUAAAAJ:vV6vV6tmYwMC:
-    citations: 9
+    citations: 10
     title: 'Safe event-triggered control of unmanned surface vehicles with Gaussian processes: Resilience in denial of service attacks and uncertain dynamics'
     year: '2025'
   DbuBsVUAAAAJ:xtRiw3GOFMkC:
@@ -314,7 +314,7 @@ papers:
     title: 'Machine Learning based Controller using Gaussian Process Regression in Electric Motors: Interpretability, Safety and Reliability'
     year: '2026'
   DbuBsVUAAAAJ:zA6iFVUQeVQC:
-    citations: 3
+    citations: 4
     title: 'Uniconflow: A unified constrained flow-matching framework for certified motion planning'
     year: '2026'
   DbuBsVUAAAAJ:zYLM7Y9cAGgC:
