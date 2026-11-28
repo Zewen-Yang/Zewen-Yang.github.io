@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-24'
+  last_updated: '2026-11-28'
 papers:
   DbuBsVUAAAAJ:-f6ydRqryjwC:
     citations: 0
@@ -50,7 +50,7 @@ papers:
     title: Research on gesture recognition and classification of dual-tree complex wavelet and spatial information
     year: '2018'
   DbuBsVUAAAAJ:IjCSPb-OGe4C:
-    citations: 45
+    citations: 46
     title: Trajectory tracking control of UUV based on backstepping sliding mode with fuzzy switching gain in diving plane
     year: '2019'
   DbuBsVUAAAAJ:KlAtU1dfN6UC:
@@ -202,7 +202,7 @@ papers:
     title: Torque-induced-overshoot reduction inspired compensator for PMSMs using motor-physics embedded gaussian process regression
     year: '2024'
   DbuBsVUAAAAJ:eQOLeE2rZwMC:
-    citations: 67
+    citations: 68
     title: Trajectory tracking control of an underactuated AUV based on backstepping sliding mode with state prediction
     year: '2019'
   DbuBsVUAAAAJ:f2IySw72cVMC:
@@ -222,7 +222,7 @@ papers:
     title: Design of Aeroponic Control System for Miniature Plant
     year: '2017'
   DbuBsVUAAAAJ:hMod-77fHWUC:
-    citations: 35
+    citations: 36
     title: Cooperative online learning for multiagent system control via gaussian processes with event-triggered mechanism
     year: '2024'
   DbuBsVUAAAAJ:hqOjcs7Dif8C:
@@ -278,7 +278,7 @@ papers:
     title: Motion Parameter Prediction for Underwater Moving Obstacle Based on Forward Looking Sonar
     year: '2019'
   DbuBsVUAAAAJ:rO6llkc54NcC:
-    citations: 7
+    citations: 9
     title: 'Safe-Night VLA: Seeing the Unseen via Thermal-Perceptive Vision-Language-Action Models for Safety-Critical Manipulation'
     year: '2026'
   DbuBsVUAAAAJ:roLk4NBRz8UC:
@@ -314,8 +314,8 @@ papers:
     title: 'Machine Learning based Controller using Gaussian Process Regression in Electric Motors: Interpretability, Safety and Reliability'
     year: '2026'
   DbuBsVUAAAAJ:zA6iFVUQeVQC:
-    citations: 4
-    title: 'Uniconflow: A unified constrained flow-matching framework for certified motion planning'
+    citations: 5
+    title: 'UniConFlow: A unified constrained flow-matching framework for certified motion planning'
     year: '2026'
   DbuBsVUAAAAJ:zYLM7Y9cAGgC:
     citations: 4
