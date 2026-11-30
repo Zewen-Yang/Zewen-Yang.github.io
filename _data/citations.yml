@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-28'
+  last_updated: '2026-11-30'
 papers:
   DbuBsVUAAAAJ:-f6ydRqryjwC:
     citations: 0
@@ -50,7 +50,7 @@ papers:
     title: Research on gesture recognition and classification of dual-tree complex wavelet and spatial information
     year: '2018'
   DbuBsVUAAAAJ:IjCSPb-OGe4C:
-    citations: 46
+    citations: 48
     title: Trajectory tracking control of UUV based on backstepping sliding mode with fuzzy switching gain in diving plane
     year: '2019'
   DbuBsVUAAAAJ:KlAtU1dfN6UC:
@@ -134,11 +134,11 @@ papers:
     title: Design of Nutrient Solution Circulation Control System for Miniature Plant
     year: '2017'
   DbuBsVUAAAAJ:Y0pCki6q_DkC:
-    citations: 43
+    citations: 44
     title: Polar cooperative navigation algorithm for multi-unmanned underwater vehicles considering communication delays
     year: '2018'
   DbuBsVUAAAAJ:YsMSGLbcyi4C:
-    citations: 114
+    citations: 115
     title: Discrete-time coordinated control of leader-following multiple AUVs under switching topologies and communication delays
     year: '2019'
   DbuBsVUAAAAJ:ZHo1McVdvXMC:
@@ -202,7 +202,7 @@ papers:
     title: Torque-induced-overshoot reduction inspired compensator for PMSMs using motor-physics embedded gaussian process regression
     year: '2024'
   DbuBsVUAAAAJ:eQOLeE2rZwMC:
-    citations: 68
+    citations: 69
     title: Trajectory tracking control of an underactuated AUV based on backstepping sliding mode with state prediction
     year: '2019'
   DbuBsVUAAAAJ:f2IySw72cVMC:
@@ -278,7 +278,7 @@ papers:
     title: Motion Parameter Prediction for Underwater Moving Obstacle Based on Forward Looking Sonar
     year: '2019'
   DbuBsVUAAAAJ:rO6llkc54NcC:
-    citations: 9
+    citations: 10
     title: 'Safe-Night VLA: Seeing the Unseen via Thermal-Perceptive Vision-Language-Action Models for Safety-Critical Manipulation'
     year: '2026'
   DbuBsVUAAAAJ:roLk4NBRz8UC:
