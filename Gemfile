@@ -32,6 +32,7 @@ end
 group :other_plugins do
     gem 'css_parser'
     gem 'observer'       # used by jekyll-scholar
+    gem 'openssl', '>= 3.3.3' # TLS compatibility with OpenSSL 3.6 during external fetches
     gem 'ostruct'        # used by jekyll-twitter-plugin
     # gem 'terser'         # used by jekyll-terser
     # gem 'unicode_utils' -- should be already installed by jekyll
