@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-20'
+  last_updated: '2026-12-31'
 papers:
   DbuBsVUAAAAJ:-f6ydRqryjwC:
     citations: 0
@@ -14,7 +14,7 @@ papers:
     title: Backstepping Control of the Underactuated AUV in Horizontal Plane Trajectory Tracking
     year: '2017'
   DbuBsVUAAAAJ:4TOpqqG69KYC:
-    citations: 4
+    citations: 5
     title: Design of Mini - Plant Factory System Based on Embedded Controller
     year: '2017'
   DbuBsVUAAAAJ:7PzlFSSx8tAC:
@@ -82,7 +82,7 @@ papers:
     title: 'COIN-GP: Cooperative Online Learning in Networked Distributed Systems with Partial Measurements via Gaussian Process Regression'
     year: '2026'
   DbuBsVUAAAAJ:P5F9QuxV20EC:
-    citations: 6
+    citations: 7
     title: RCM constraint-consistent dynamic control in surgical robots
     year: '2026'
   DbuBsVUAAAAJ:QIV2ME_5wuYC:
@@ -110,7 +110,7 @@ papers:
     title: Optimal placement of sensors in a miniature plant under variable wind speed
     year: '2018'
   DbuBsVUAAAAJ:Tyk-4Ss8FVUC:
-    citations: 65
+    citations: 66
     title: "Kapur\u2019s entropy for underwater multilevel thresholding image segmentation based on whale optimization algorithm"
     year: '2020'
   DbuBsVUAAAAJ:UeHWp8X0CEIC:
@@ -190,7 +190,7 @@ papers:
     title: Discrete-time Path Tracking Control of Multiple UUVs Based on Virtual Leader under Time Varying Delay
     year: '2018'
   DbuBsVUAAAAJ:dfsIfKJdRG4C:
-    citations: 41
+    citations: 42
     title: 'SafeFlow: Safe robot motion planning with flow matching via control barrier functions'
     year: '2025'
   DbuBsVUAAAAJ:dhFuZR0502QC:
@@ -278,7 +278,7 @@ papers:
     title: Motion Parameter Prediction for Underwater Moving Obstacle Based on Forward Looking Sonar
     year: '2019'
   DbuBsVUAAAAJ:rO6llkc54NcC:
-    citations: 12
+    citations: 13
     title: 'Safe-Night VLA: Seeing the Unseen via Thermal-Perceptive Vision-Language-Action Models for Safety-Critical Manipulation'
     year: '2026'
   DbuBsVUAAAAJ:roLk4NBRz8UC:
@@ -286,7 +286,7 @@ papers:
     title: "Two\u2010dimensional optimal path planning for autonomous underwater vehicle using a whale optimization algorithm"
     year: '2021'
   DbuBsVUAAAAJ:u-x6o8ySG0sC:
-    citations: 19
+    citations: 20
     title: "A novel path planning for AUV based on objects\u2019 motion parameters predication"
     year: '2018'
   DbuBsVUAAAAJ:u5HHmVD_uO8C:
@@ -306,7 +306,7 @@ papers:
     title: 'Safe event-triggered control of unmanned surface vehicles with Gaussian processes: Resilience in denial of service attacks and uncertain dynamics'
     year: '2025'
   DbuBsVUAAAAJ:xtRiw3GOFMkC:
-    citations: 8
+    citations: 9
     title: Interpretable molecular encodings and representations for machine learning tasks
     year: '2024'
   DbuBsVUAAAAJ:yD5IFk8b50cC:

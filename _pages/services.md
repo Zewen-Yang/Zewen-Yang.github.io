@@ -45,6 +45,7 @@ nav_order: 8
 | :------------------------------------------------------------------- | --------------: |
 | IFAC World Congress                                                  |            2026 |
 | IEEE Transactions on Industrial Informatics (TII)                    |            2026 |
+| Ocean Engineering                                                    |            2026 |
 | IEEE/CAA Journal of Automatica Sinica (JAS)                          | 2021, 2025–2026 |
 | IEEE European Control Conference (ECC)                               |      2023, 2026 |
 | IEEE Transactions on Automatic Control (TAC)                         |            2025 |
