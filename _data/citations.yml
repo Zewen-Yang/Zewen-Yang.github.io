@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-31'
+  last_updated: '2027-01-01'
 papers:
   DbuBsVUAAAAJ:-f6ydRqryjwC:
     citations: 0
@@ -142,7 +142,7 @@ papers:
     title: Discrete-time coordinated control of leader-following multiple AUVs under switching topologies and communication delays
     year: '2019'
   DbuBsVUAAAAJ:ZHo1McVdvXMC:
-    citations: 2
+    citations: 3
     title: Contact-Safe Reinforcement Learning with ProMP Reparameterization and Energy Awareness
     year: '2026'
   DbuBsVUAAAAJ:ZeXyd9-uunAC:
@@ -278,7 +278,7 @@ papers:
     title: Motion Parameter Prediction for Underwater Moving Obstacle Based on Forward Looking Sonar
     year: '2019'
   DbuBsVUAAAAJ:rO6llkc54NcC:
-    citations: 13
+    citations: 15
     title: 'Safe-Night VLA: Seeing the Unseen via Thermal-Perceptive Vision-Language-Action Models for Safety-Critical Manipulation'
     year: '2026'
   DbuBsVUAAAAJ:roLk4NBRz8UC:
